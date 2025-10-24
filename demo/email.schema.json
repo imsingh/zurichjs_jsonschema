@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.com/email.schema.json",
+  "title": "Email Validation Schema",
+  "type": "string",
+  "format": "email",
+  "description": "The email address of the user",
+  "minLength": 5,
+  "maxLength": 254,
+  "pattern": "^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*$",
+  "examples": [
+    "user@example.com",
+    "john.doe@company.co.uk",
+    "test+tag@domain.com"
+  ],
+  "errorMessage": {
+    "pattern": "Email must be a valid email address format (e.g., user@example.com)",
+    "minLength": "Email must be at least 5 characters long",
+    "maxLength": "Email must not exceed 254 characters (RFC 5321 limit)",
+    "format": "Must be a valid email format"
+  }
+}

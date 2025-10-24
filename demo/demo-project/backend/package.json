@@ -1,0 +1,22 @@
+{
+  "name": "jsonschema-backend",
+  "version": "1.0.0",
+  "description": "Express API that validates firstname/lastname payloads with JSON Schema.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests"
+  },
+  "keywords": [
+    "express",
+    "json-schema",
+    "ajv",
+    "demo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "express": "^4.19.2"
+  }
+}

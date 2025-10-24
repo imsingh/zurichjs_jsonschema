@@ -1,0 +1,27 @@
+{
+    "type": "object",
+    "properties": {
+        "firstname": {
+            "type": "string",
+            "description": "This is the firstname"
+        },
+        "lastname": {
+            "type": "string"
+        },
+        "age": {
+            "type": "number",
+            "minimum": 18
+        },
+        "hobbies": {
+            "type": "array",
+            "items": {
+                "type": "string",
+                "minLength": 3
+            },
+            "minItems": 1
+        },
+        "email": {
+            "$ref": "email.schema.json"
+        }
+    }
+}
